@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "job-critical-path-analyzer",
+  "title": "Job Critical Path Analyzer",
+  "summary": "Find the critical path and scheduling slack in a graph of dependent jobs.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Job durations and dependency lists",
+    "outputs": "Earliest/latest times, slack and critical path",
+    "documentation": "README.md",
+    "limitations": "Assumes unlimited parallel resources and no dependency lag; does not execute jobs."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "critical-path",
+    "scheduling",
+    "dag",
+    "project-planning",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#CriticalPath",
+    "#Scheduling",
+    "#Dag",
+    "#ProjectPlanning",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Find the critical path and scheduling slack in a graph of dependent jobs. Inputs: Job durations and dependency lists. Outputs: Earliest/latest times, slack and critical path. Limits: Assumes unlimited parallel resources and no dependency lag; does not execute jobs.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

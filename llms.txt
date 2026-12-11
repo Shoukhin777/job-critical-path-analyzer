@@ -1,0 +1,28 @@
+# Job Critical Path Analyzer
+
+> Find the critical path and scheduling slack in a graph of dependent jobs.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Job durations and dependency lists
+- Outputs: Earliest/latest times, slack and critical path
+- Example: `python tool.py input.json`
+- Limitations: Assumes unlimited parallel resources and no dependency lag; does not execute jobs.
+- Topics: critical-path, scheduling, dag, project-planning, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
